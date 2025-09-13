@@ -1,0 +1,13 @@
+file,kind,algorithm,best_sec,median_sec
+стаття 1.txt,exists,KMP,0.00001904,0.00001921
+стаття 1.txt,exists,RabinKarp,0.00010708,0.00010725
+стаття 1.txt,exists,BoyerMoore,0.00003392,0.00003413
+стаття 1.txt,fake,KMP,0.00016354,0.00016375
+стаття 1.txt,fake,RabinKarp,0.00087250,0.00089988
+стаття 1.txt,fake,BoyerMoore,0.00007679,0.00007971
+стаття 2 (1).txt,exists,KMP,0.00074571,0.00075654
+стаття 2 (1).txt,exists,RabinKarp,0.00390050,0.00398988
+стаття 2 (1).txt,exists,BoyerMoore,0.00055888,0.00057150
+стаття 2 (1).txt,fake,KMP,0.00075388,0.00075575
+стаття 2 (1).txt,fake,RabinKarp,0.00394300,0.00398421
+стаття 2 (1).txt,fake,BoyerMoore,0.00029921,0.00030800
